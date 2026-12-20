@@ -1,0 +1,226 @@
+<section class="cover">
+  {{COVER_ART}}
+  <div class="cover-inner">
+    <p class="cover-kicker">E-commerce operating plan &middot; first three months</p>
+    <h1>Zanhua Studio</h1>
+    <p class="cover-title2">Taking a hanfu hairpin shop online</p>
+    <p class="cover-sub">How a small business can manage orders, payments, delivery and returns with limited resources, while coping with order growth and payment problems</p>
+    <table class="cover-meta">
+      <tr><td>Student ID</td><td>[Student ID]</td></tr>
+      <tr><td>Name</td><td>[Name]</td></tr>
+      <tr><td>Course</td><td>[Course name and code]</td></tr>
+      <tr><td>Submission date</td><td>[Date]</td></tr>
+      <tr><td>Word count (abstract + main text)</td><td>{{WORDCOUNT}} words</td></tr>
+    </table>
+    <p class="cover-note">Zanhua Studio is a fictional business. All prices, volumes, capacities and lead times come from the case appendices. Accompanying workbook: StudentID_Name_Calculations.xlsx</p>
+  </div>
+</section>
+
+<section class="count" id="abstract">
+<h2 class="notoc">Abstract</h2>
+<p>This report designs a three-month e-commerce operating plan for Zanhua Studio, a fictional Shanghai shop moving its hanfu hairpin sales online across mainland China. Two complete plans are compared. Plan A uses a platform store, Payment Service A and an in-house warehouse with a packing upgrade. Plan B uses an independent website, Service B and Express 3PL. Plan A is selected. It gives an operating surplus under the case assumptions of CNY 83,360 in a normal month, against CNY 79,512 for Plan B, and keeps packing of fragile ornaments in-house. Its setup investment is CNY 15,700. For the known peak month, a picking upgrade lifts line capacity to 140 orders a day, with packing as the new bottleneck, and an advance order of 675 items closes a 55-item stock gap. Cumulative setup reaches CNY 17,200. The report also sets payment, refund and reconciliation rules, applies them to a duplicate payment, and assigns security controls.</p>
+<figure class="glance">
+{{FIG_GLANCE}}
+<figcaption>Figure 1. The selected plan at a glance. Source: workbook, Key_Results sheet.</figcaption>
+</figure>
+</section>
+
+<section class="toc">
+<h2 class="notoc">Contents</h2>
+{{TOC}}
+</section>
+
+<section class="toc">
+<h2 class="notoc">List of figures and tables</h2>
+{{LOF}}
+</section>
+
+<section class="count">
+<h2>1. Business, customers and service promise</h2>
+<p>Zanhua Studio sells hanfu-style hair accessories at hanfu events and markets in Shanghai. It sells traditional hairpins: single-prong pins (簪), two-prong pins (钗) and hanging-ornament pins (步摇). Three artisan workshops the shop already uses make them in batches to standard designs, which makes 1,800 orders a month credible. Accessory supply in this market comes mostly from small family workshops, and hairpin artisans reproduce designs for around CNY 100 each (Liang, 2022), consistent with the case price of CNY 120.</p>
+<p>The target customers are young women who wear hanfu for festivals, photo shoots and community events. A Yicai and Tmall report found that women born after 1995 made up around 80% of hanfu consumers, and Taobao data showed that items priced CNY 100–300 took over 60% of hanfu sales (Zheng, 2021). These customers have three needs. First, the piece must match the dynasty style of the outfit; buyers pair particular hairpins with, for example, Ming-dynasty hanfu (Liang, 2022). Second, the pin must hold a styled bun all day. A hanfu retailer advises a 10–15 cm shaft with a textured surface, because short or mirror-polished pins slip (Jianxi Hanfu, 2025). Third, the item must arrive before a fixed event date.</p>
+<p>The product is designed around these needs (Figure 2). Each pin has a lightly textured shaft in the 10–15 cm range, and every design is listed in named dynasty styles and colour variants. Hanging ornaments are packed in rigid boxes. The service promise is as follows. An order is dispatched by the end of the next working day after its payment passes Checkpoint 1. The carrier quotes delivery 1–3 working days after dispatch, so event buyers are advised to order five working days ahead (A8); this is advice, not an on-time rate. Unused items in original packaging can be returned within seven days of receipt, under the national no-reason rule (Beijing Municipal People's Government, 2023). Damaged-on-arrival items are replaced or refunded.</p>
+<figure>
+{{FIG_NEEDS}}
+<figcaption>Figure 2. The three product types, and how each customer need becomes a product feature and an operating rule. Source: own design from the cited sources and assumptions A7 and A10.</figcaption>
+</figure>
+</section>
+
+<section class="count">
+<h2>2. Business model and sales channel (Task 1)</h2>
+<p>Zanhua sells physical goods directly to consumers, so by trading parties it is business-to-consumer (B2C). By source of revenue it earns a merchandise margin on product sales (CNY 120 price against CNY 55 purchase cost), not commission, advertising or subscription income. By sales channel it sells through a third-party marketplace store, not its own website.</p>
+<p>Figure 3 shows the parties and flows. The business selects designs, publishes listings, releases paid orders, runs the warehouse, handles returns and reconciles records. The platform hosts the store, provides search and order management, enforces return rules, and charges CNY 800 a month plus 3% of sales value. Workshops supply within the three-day lead time. The payment provider captures payments, sends notifications, processes refunds and pays out after three working days. The carrier is paid through the in-house CNY 6 per-order fee, which covers packaging and delivery. The main costs are product purchases (CNY 99,000 a month), logistics, channel and payment fees, tool fees and CNY 6,000 of other fixed costs.</p>
+<figure>
+{{FIG_MODEL}}
+<figcaption>Figure 3. Business model: how goods, orders and money move between the parties in a normal month (CNY). Source: workbook, Monthly_Surplus sheet; roles from Appendix 1.</figcaption>
+</figure>
+<figure>
+{{FIG_CHANNEL}}
+<figcaption>Figure 4. Channel cost over three normal months, on the same 1,800-order forecast (CNY). No channel is assumed to bring extra orders. Source: workbook, Options sheet.</figcaption>
+</figure>
+<p>The independent website has the lowest monthly fee (CNY 6,000 against CNY 7,280). However, its extra setup of CNY 5,000 takes 3.91 months to recover, longer than the three-month horizon, so over three months it costs CNY 24,000 against CNY 22,840 (Figure 4). Combined channels cost the most (CNY 39,064) and split one stock pool across two order systems, which adds synchronisation work and overselling risk.</p>
+<p>The platform store is chosen for customer access, not popularity. Hanfu buyers already search and compare on Taobao, where horse-face skirts are the leading hanfu item (Zhu, 2024). A shopper can find a matching pin where she buys the outfit and check reviews before an event. The cost of this choice is access to data. The platform controls customer contact and export depth, so Zanhua can analyse its orders but cannot build its own customer list. Day to day, there is one order source to reconcile, and the platform maintains the storefront and its HTTPS.</p>
+</section>
+
+<section class="count">
+<h2>3. Transaction flow and information links (Task 2)</h2>
+<p>Four identifiers link the records (Figure 5 and Table 1). The product ID is set per design, colour and variant, not per piece. Handmade-style designs differ only in bead colour or ornament length, and a wrong variant would ruin an outfit match. Each order ID holds one product ID, and each payment transaction ID must reference exactly one order ID. The tracking number is added at packing, and the return authorisation and refund ID link back to the same order and transaction.</p>
+<figure>
+{{FIG_LINKS}}
+<figcaption>Figure 5. How the record identifiers link. Every arrow is a field that must match before the next stage starts. Source: own design.</figcaption>
+</figure>
+{{TABLE_LINKS}}
+
+<p>Mismatches are caught in two ways. Each checkpoint in the flowchart (Figure 6) compares records before work continues (Table 2), and the integration tool lists exceptions. These include a paid order with no capture, a capture with no order or a different amount, two captures on one order, a late dispatch, a dispatch without tracking, and a return that has not been refunded.</p>
+{{TABLE_CHECKPOINTS}}
+<p>Figure 6 shows the nine stages across five swimlanes and includes the Task 3 payment rules. Orders are released only after Checkpoint 1, refunds are paid against the original transaction, and a daily reconciliation closes each working day. Red boxes are exception paths.</p>
+<figure class="flow">
+{{FLOWCHART}}
+<figcaption>Figure 6. Transaction flowchart with responsibilities, checkpoints (CP1–CP3), exception paths and daily reconciliation. Source: own design based on Appendices 1–2.</figcaption>
+</figure>
+<p>Data integration is chosen over manual records or existing software alone. At 90 orders a day, rising to 135 at peak, manual work would mean matching 90–135 captures against orders, stock and tracking every day, and one missed line causes a wrong dispatch. The tool links the four IDs and synchronises statuses, but staff still clear its exception list (Appendix 2). Barcode scanning is not bought: it adds no capacity and would push cumulative setup to CNY 19,700. Instead, CP2 uses printed SKU bin labels and a visual check (A6).</p>
+</section>
+
+<section class="count">
+<h2>4. Payment, refunds and reconciliation (Task 3)</h2>
+<p>The two services differ only in cost and payout timing (Figure 7; Appendix A8). Service A costs 1.0% × CNY 120 + CNY 0.50 = CNY 1.70 per capture, and Service B costs 1.8% × CNY 120 = CNY 2.16. In a normal month A costs CNY 3,060 against CNY 3,888, saving CNY 828. This recovers A's extra CNY 700 activation fee in 0.85 months. The trade-off is cash. With a three-day payout, about CNY 32,400 of captured sales is waiting to reach the bank in a normal month, and CNY 48,600 at peak, against CNY 10,800 and CNY 16,200 with B. Service A is chosen for its lower cost; the cash gap is funded outside the setup budget (Table 9).</p>
+<figure>
+{{FIG_PAYMENT}}
+<figcaption>Figure 7. Service A is cheaper; Service B releases cash sooner (CNY). Source: workbook, Payment sheet.</figcaption>
+</figure>
+<p>Three payment states are kept separate: the customer paying (seen only on the customer's screen), the provider capturing (the only state that releases goods) and the merchant receiving the payout (three working days later, never delaying dispatch). At CP1, the order desk officer, supported by the integration tool, checks the provider's record. It must show status captured, amount CNY 120, currency CNY, the matching order reference, a single capture, and no other hold such as an address query. A screenshot or an unmatched notification never releases an order. A real provider requires signature verification, resends notifications up to 15 times, warns that duplicates can arrive and tells merchants to query the order as well (WeChat Pay, 2024; Figure 8), so a notification is a prompt, not proof.</p>
+
+<p>Refunds start from a confirmed reason: a CP3 inspection, a cancellation before dispatch, or a duplicate capture. The order desk officer raises the refund against the original transaction ID, for no more than the captured amount, and the finance and admin officer approves it. A refund is complete only when the provider shows its refund ID as successful; the customer is then given the amount and the ID. Each working day, the finance and admin officer matches order statuses with captures and refunds. Each payout is matched with the captures from three working days earlier, minus refunds. Differences are cleared or escalated before the next day's releases (worked example: Table 10).</p>
+<figure class="shot">
+{{FIG_SCREENSHOT}}
+<figcaption>Figure 8. A mainland payment provider's notification rules (in Chinese). Merchants must not rely on the notification alone and must also query the order; duplicates can arrive; unacknowledged notifications are resent up to 15 times. Source: WeChat Pay (2024), captured 15 December 2026.</figcaption>
+</figure>
+</section>
+
+<section class="count">
+<h2>5. Inventory and fulfilment (Task 4)</h2>
+<p>Table 3 compares the three logistics arrangements. Economy 3PL is the cheapest in a normal month (CNY 15,100), but its 110-order limit fails the peak by 25 orders a day, and a 3–5 day quote suits event deadlines poorly. Express 3PL meets both volumes and quotes 1–2 days, but it costs CNY 20,800 a month. The in-house warehouse costs CNY 16,500 with the packing upgrade. It keeps packing of fragile ornaments to Zanhua's own standard and lets returns be inspected on site, so it is chosen. Its weakness is delivery time: the carrier's 1–3 days start only after dispatch, and internal queues come first. Carriers collect at a booked time or within an hour (JD Logistics, n.d.), so a daily collection after packing makes the dispatch scan the hand-over point.</p>
+{{TABLE_LOGISTICS}}
+<p>The in-house line is limited by its slowest stage (Figure 9). Initial packing handles 80 orders a day, 10 below normal demand, so 200 orders a month would go unprocessed. The packing upgrade raises packing to 140 and changes nothing else. Picking (120) then becomes the bottleneck, at 75% utilisation with 30 orders a day spare. Quoted capacity is not proof of real output, so actual daily output is recorded against it.</p>
+<figure>
+{{FIG_CAPACITY}}
+<figcaption>Figure 9. In-house station capacity against demand (orders per working day). Each upgrade raises one station only, so the bottleneck moves. Source: workbook, Capacity sheet.</figcaption>
+</figure>
+<p>Stock available for new orders is 450 − 90 reserved − 10 on hold = 350 items. Reserved items belong to earlier orders, and held items cannot be sold until inspected and released. A cancelled unpaid order returns its unit to available stock (A1), and a returned item counts only after passing CP3. Normal demand over the three-day lead time is 90 × 3 = 270 items, leaving 80 spare. The replenishment policy (A3) sets a reorder point of four days' demand (360 items) and an order quantity of five days' demand (450). As 350 is below 360, the first order is placed before work on day 1 and is usable on day 4. Each order needs CNY 24,750 of product funding outside the setup budget. A day-by-day check shows no unmet demand (Figure 14).</p>
+<p>Returns follow Figure 6. A change-of-mind return must be unused, in original packaging and within seven days of receipt. The customer pays return freight, and the refund is made within seven days of receiving the goods (Beijing Municipal People's Government, 2023). Damage claims need photos within 48 hours (A7), and used items are not accepted. Table 7 lists the fulfilment indicators recorded.</p>
+</section>
+
+<section class="count">
+<h2>6. Security controls and responsibilities (Task 5)</h2>
+<p>Table 4 sets out five risks across five areas: staff accounts, order and payment records, warehouse stock data, supplier files and system recovery. Figure 10 groups their controls. The account, logging and backup package (CNY 3,000 setup, CNY 300 a month) is bought because every risk depends on one of its functions: multi-factor authentication, role permissions, logs or a separate backup. It provides tools, not outcomes, so each control has a named owner, and no percentage reduction in risk is claimed.</p>
+{{TABLE_SECURITY}}
+<figure>
+{{FIG_CONTROLS}}
+<figcaption>Figure 10. The Table 4 controls grouped by what they do: prevent a risk, detect it, or recover from it. Colours show the role that carries each one out. Source: own design.</figcaption>
+</figure>
+<p>HTTPS protects order and login traffic from being read or altered and confirms the server's identity (OWASP, n.d.). The platform provides it for the store, but staff use the seller back end only over HTTPS. Authentication uses individual accounts with a second factor, which NIST recommends offering even at the lowest assurance level (NIST, 2025). Permissions follow roles: the warehouse sees orders but not prices, payout details or refunds. Logs show who changed a status, price or bank detail, and they are reviewed at daily reconciliation. Backups follow NCSC (2026): a daily copy goes to a device that is not left connected, and a restore is tested monthly. The owner creates each account with the smallest role needed, reviews the account list monthly, and closes a leaver's account the same day. Recovery follows a written order. The latest backup is restored to a spare laptop, the day's orders and captures are downloaded again from the platform and provider, reconciliation is re-run, and only then are orders released.</p>
+</section>
+
+<section class="count">
+<h2>7. Two candidate plans and final choice (Task 6)</h2>
+<p>Both plans meet the service promise and the CNY 18,000 budget, and they differ in three major decisions: channel, payment service and logistics (Table 5). They are compared on the case formula: <i>operating surplus = revenue − product costs − channel fees − payment fees − logistics − tool fees − other fixed costs</i>. Plan B is genuinely workable. Its quoted delivery is faster, its 160-order limit covers the peak with no further investment, payouts arrive two days sooner, and it owns its customer data. Running its own website, Plan B must also manage its HTTPS certificate and checkout page. Plan A earns CNY 3,848 more each normal month, mainly from logistics (Figure 11), and the advantage does not depend on the forecast. Excluding product purchases, Plan A is lower on both fixed cost (CNY 13,300 against 13,800 a month) and variable cost (CNY 11.30 against 13.16 per order), so it is cheaper at any volume within its capacity; even with the peak upgrade it stays cheaper above 162 orders a month (Table 6). The choice therefore rests on capacity and delivery.</p>
+{{TABLE_PLANS}}
+{{TABLE_COSTSPLIT}}
+<figure>
+{{FIG_COSTS}}
+<figcaption>Figure 11. Normal-month costs excluding product purchases (CNY 99,000 in both plans). Plan A's advantage comes from logistics. Source: workbook, Monthly_Surplus sheet.</figcaption>
+</figure>
+<p>Plan A is selected because its cost advantage comes with sufficient capacity after the packing upgrade, and its packing control suits fragile ornaments. Its costs are a slower quoted delivery and an upgrade before the peak, which takes cumulative setup to CNY 17,200 and leaves CNY 800 of headroom (Figure 12). The three highest-priority actions are:</p>
+<ol>
+<li>Configure the CP1 release rule and daily reconciliation with the exception list (order desk officer; finance and admin officer).</li>
+<li>Install the packing upgrade before launch, then the picking upgrade and advance stock before the peak (owner-manager with the warehouse supervisor).</li>
+<li>Set up individual accounts with multi-factor authentication, role permissions and a tested backup (owner-manager).</li>
+</ol>
+<figure>
+{{FIG_BUDGET}}
+<figcaption>Figure 12. Cumulative setup investment against the CNY 18,000 budget (CNY), including Plan A's peak upgrade. Source: workbook, Setup_Budget sheet.</figcaption>
+</figure>
+<p>Figure 13 sets out the sequence and Table 7 the indicators, with internal targets because no historical rate exists.</p>
+<figure>
+{{FIG_TIMELINE}}
+<figcaption>Figure 13. Three-month implementation plan. Bars show work periods, diamonds show deadlines, and colours show the responsible role. Source: own plan; detail in Appendix D.</figcaption>
+</figure>
+{{TABLE_KPI}}
+<p>One condition would change the choice. If tracking data from months 1–2 show delivery often exceeding the quoted 1–3 days, and event customers missing dates, Zanhua should switch to Express 3PL for month 3 instead of buying the picking upgrade. Cumulative setup would be CNY 17,700, the in-house fees would not be refunded, and peak logistics would cost CNY 8,000 more. The decision must be made before day 18 of month 2, because buying the upgrade and then switching would cost CNY 19,200, over budget.</p>
+</section>
+
+<section class="count">
+<h2>8. Scenario 1: peak-month growth</h2>
+<p>The known peak is the run-up to China Huafu Day, set in 2018 on the third day of the third lunar month (China Daily, 2021): Friday 9 April 2027 (Hong Kong Observatory, n.d.; A13). At 2,700 orders, demand is 135 orders per working day. The original plan cannot keep its promise: picking at 120 leaves 15 orders a day unprocessed (300 a month), and the queue grows daily. A picking upgrade (CNY 1,500 setup, CNY 800 a month) raises picking to 180. Packing then becomes the bottleneck at 140, a 96.4% utilisation with only five orders a day spare, while dispatch at 150 has 15 spare (Figure 9). One absence at packing would break the promise, so the warehouse supervisor monitors packed orders hourly. As Appendix 2 allows quoted extra arrangements, a temporary packing labour quote is obtained in month 2 (A14; not costed here), for use if packing falls behind two days running (Table 7).</p>
+<p>The 350 available items fall 55 short of three days of peak demand (405), and stock runs out on peak day 3 (Figure 14). If those 55 orders wait, day 4 needs 190 orders processed against capacity of 140; with five spare a day, the backlog takes 11 working days to clear (day 14), breaking the promise. Because the peak date is known, an advance order of 675 items (five peak days) is placed before work on Tuesday 9 March (day 18 of month 2). It is usable on peak day 1 and needs CNY 37,125 of product funding. With the advance order and a peak reorder point of 540, no demand is unmet. Real batches may take longer, so workshop supply is confirmed in month 2 (A5).</p>
+<figure>
+{{FIG_STOCK}}
+<figcaption>Figure 14. Closing stock by working day under the replenishment policy (items). Without advance stock, 55 orders cannot ship on peak day 3. Source: workbook, Stock sheet (Sims 1–3).</figcaption>
+</figure>
+<p>Peak-month operating surplus under the case assumptions is CNY 130,890, CNY 47,530 above a normal month (Figure 15 and Table 8). Only variable costs and the CNY 800 upgrade fee change. Over two normal months and one peak month, the surplus is CNY 297,610, with cumulative setup of CNY 17,200. Because national parcel peaks strain carriers (777 million parcels on one day around Double 11 in 2025; Luo, 2025), peak order-by advice is seven working days (A8). Figure 16 shows a buyer ordering by Tuesday 30 March for the 9 April event: even the slowest quote leaves two working days spare.</p>
+<figure>
+{{FIG_WATERFALL}}
+<figcaption>Figure 15. From normal-month to peak-month operating surplus for Plan A (CNY). Source: workbook, Monthly_Surplus sheet.</figcaption>
+</figure>
+<figure>
+{{FIG_PROMISE}}
+<figcaption>Figure 16. The delivery promise for one peak-month event buyer: seven working days from order to event. Source: own service rule; dates from Hong Kong Observatory (n.d.) and A13.</figcaption>
+</figure>
+{{TABLE_PEAK}}
+<p>Table 9 adds up the funding needed outside the setup budget: CNY 110,475 for Plan A, 44% of it peak sales waiting for payout, against CNY 78,075 for Plan B. The amounts fall due at different times.</p>
+{{TABLE_FUNDING}}
+</section>
+
+<section class="count">
+<h2>9. Scenario 2: duplicate payment on order R-601</h2>
+<p>Figure 17 applies the Task 3 rules. The order desk officer first verifies the provider's records for P-01 and P-02 (status, amount, currency, order reference and time) and the integration log for the P-01 notification. Only then are the R-601 history and reservation checked. R-601 remains one order, but with two captures it is held at CP1. P-01, the first valid capture, becomes the payment of record. Once the order desk officer records P-02 as a duplicate and raises its refund, R-601 has one valid capture, passes CP1 and is released; the duplicate is handled as a separate refund. One unit stays reserved, and any second reservation created by the retry is cancelled and its unit released. The CNY 120 refund against P-02 follows the Task 3 refund rule, and Table 10 shows the day's reconciliation. The customer's message confirms that R-601 is paid, gives the dispatch date, the refund amount and refund ID and the expected timing, and asks them not to pay again.</p>
+<figure>
+{{FIG_INCIDENT}}
+<figcaption>Figure 17. What happened, and how the rules resolve it. Source: case Scenario 2; response is own design.</figcaption>
+</figure>
+<p>The information flow may have failed at three points. The P-01 notification may have been delayed or rejected, for example by failed signature verification. The integration may not have synchronised the status. And checkout accepted a second payment on an order that was already captured. To prevent a repeat, three checks are added. First, checkout queries the provider for an existing capture before a new attempt, using one idempotency key per order so that a retry cannot complete twice (Stripe, n.d.). Second, the status message reads "payment processing – do not pay again". Third, the exception list flags second captures every two hours (A4). The records kept afterwards are the R-601 status history, both capture records with their notification logs, the refund record, the customer messages, an incident note with its root cause, and that day's reconciliation, matched to the later payout. The incident stays out of the baseline figures.</p>
+{{TABLE_RECON}}
+</section>
+
+<section class="count">
+<h2>10. Limitations</h2>
+<p>The case data simplify reality in four ways. First, real marketplaces set their own fees and tie payment to their own rules: Taobao's service agreement lets it instruct Alipay to stop a seller's collections or freeze funds when the seller breaches the agreement in specified cases such as fraud or counterfeit sales (Taobao, 2025). A free choice between Services A and B may therefore not exist. Second, every order is one item, but buyers often purchase several pins for one outfit, which would change picking time and shipping costs. Third, handmade batches from family workshops (Liang, 2022) may take longer than three working days to restock. Fourth, quoted delivery times are not performance data. Each is a condition to monitor.</p>
+</section>
+
+<section class="count">
+<h2>11. Conclusion</h2>
+<p>Table 11 records each decision, its best rejected alternative and the number that decided it. Plan A gives the higher operating surplus at any realistic volume its capacity allows, provided both upgrades and the advance order are timed correctly; its remaining risks are managed through monitoring, order-by dates, a packing contingency and a switch condition.</p>
+{{TABLE_DECISIONS}}
+</section>
+<!--AI_STATEMENT-->
+
+<section class="refs">
+<h2>References</h2>
+{{REFERENCES}}
+</section>
+
+<section class="appendix">
+<h2>Appendix A. Calculation tables</h2>
+<p class="small">All values are produced by the formulas in StudentID_Name_Calculations.xlsx (sheet names in brackets) and are reproduced here with the same rounding. Units: CNY unless stated; capacity in orders per working day; stock in items. These tables are also the data behind Figures 1, 3, 4, 7, 9, 11, 12, 14 and 15.</p>
+{{APPENDIX_TABLES}}
+</section>
+
+<section class="appendix">
+<h2>Appendix B. Evidence table</h2>
+{{TABLE_EVIDENCE}}
+</section>
+
+<section class="appendix">
+<h2>Appendix C. Information types and assumptions register</h2>
+{{TABLE_ASSUMPTIONS}}
+</section>
+
+<section class="appendix">
+<h2>Appendix D. Implementation plan detail</h2>
+{{TABLE_IMPL}}
+</section>
+
+<section class="appendix">
+<h2>Appendix E. Assessment criteria map</h2>
+{{TABLE_CRITERIA}}
+</section>
