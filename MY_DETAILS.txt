@@ -1,0 +1,22 @@
+# Fill in your details after each colon, save this file,
+# then double-click "Rebuild report.command" in this folder.
+# The report and workbook are rebuilt with your details and renamed to
+# StudentID_Name_Ecommerce_Report.pdf and StudentID_Name_Calculations.xlsx automatically.
+
+Student ID:20263830043
+Name: Salina Giri
+Course: E-Commerce
+Submission date: 18 Dec 2026
+
+# Optional: the exact start of the file names. Leave blank to use StudentID_Name
+# (spaces in your name are removed, e.g. "2024001_SalinaLee").
+File name prefix:
+
+AI statement: I used Claude (Anthropic) for three purposes: to search for sources on hanfu consumers, payment notifications and return rules; to revise the grammar and clarity of sections I had written; and to draw Figures 4, 7 and 10 from my own process design and calculations. I opened and read every cited source myself and checked that each claim matches it. All analysis, plan choices and calculations are my own, and I checked every figure in the report against my workbook.
+
+# It is excluded from the word count. Leave it blank to print no statement.
+# Keep it on ONE line and make sure every sentence is true of how you worked.
+AI statement:
+
+# Your earlier draft, kept for reference only (not used, because the line starts with #):
+# Use of generative AI. I used Claude (Anthropic) for three purposes: to search for sources on hanfu consumers, payment notifications and return rules; to revise the grammar and clarity of sections I had written; and to draw Figures 4, 7 and 10 from my own process design and calculations. I opened and read every cited source myself and checked that each claim matches it. All analysis, plan choices and calculations are my own, and I checked every figure in the report against my workbook.
